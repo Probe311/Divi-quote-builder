@@ -1,0 +1,16 @@
+/* Divi Quote Builder - Liste des modules dans le Visual Builder */
+
+[data-slug="divi_quote_builder_form"],
+[data-slug^="divi_quote_builder_"] {
+	background: #0e7490 !important;
+	color: #fff !important;
+}
+
+[data-slug="divi_quote_builder_form"] *,
+[data-slug^="divi_quote_builder_"] * {
+	color: #fff !important;
+}
+
+[data-slug^="divi_quote_builder_"]:hover {
+	background: #0c636d !important;
+}

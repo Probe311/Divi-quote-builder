@@ -1,0 +1,461 @@
+/* Divi Quote Builder - Formulaire de devis */
+
+.divi-quote-builder-form {
+	max-width: 800px;
+	margin: 0 auto;
+}
+
+.divi-quote-builder-form .dqb-form-title {
+	margin: 0 0 1em;
+}
+
+.divi-quote-builder-form .dqb-messages {
+	margin-bottom: 1em;
+}
+
+.divi-quote-builder-form .dqb-success-message,
+.divi-quote-builder-form .dqb-error-message {
+	padding: 0.75em 1em;
+	border-radius: 4px;
+}
+
+.divi-quote-builder-form .dqb-success-message {
+	background: #d4edda;
+	color: #155724;
+	border: 1px solid #c3e6cb;
+}
+
+.divi-quote-builder-form .dqb-error-message {
+	background: #f8d7da;
+	color: #721c24;
+	border: 1px solid #f5c6cb;
+}
+
+.divi-quote-builder-form .dqb-step {
+	border: none;
+	margin: 0 0 1.5em;
+	padding: 0;
+}
+
+.divi-quote-builder-form .dqb-step.dqb-step-hidden {
+	display: none !important;
+}
+
+.divi-quote-builder-form .dqb-step-title {
+	font-weight: 600;
+	margin-bottom: 1em;
+	display: block;
+}
+
+.divi-quote-builder-form .dqb-products-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: 1em;
+	margin-bottom: 1.5em;
+}
+
+.divi-quote-builder-form .dqb-product-card {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	padding: 1em;
+	border: 2px solid #e0e0e0;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.divi-quote-builder-form .dqb-product-card:hover {
+	border-color: #bbb;
+}
+
+.divi-quote-builder-form .dqb-product-card:has(.dqb-product-checkbox:checked) {
+	border-color: #3B82F6;
+	box-shadow: 0 0 0 1px #3B82F6;
+}
+
+.divi-quote-builder-form .dqb-product-checkbox {
+	margin: 0 0 0.5em;
+}
+
+.divi-quote-builder-form .dqb-product-image {
+	display: block;
+	margin-bottom: 0.5em;
+}
+
+.divi-quote-builder-form .dqb-product-image img {
+	max-width: 100%;
+	height: auto;
+	display: block;
+	border-radius: 4px;
+}
+
+.divi-quote-builder-form .dqb-product-label {
+	font-weight: 600;
+	margin-bottom: 0.25em;
+}
+
+.divi-quote-builder-form .dqb-product-desc {
+	font-size: 0.9em;
+	color: #666;
+	margin-bottom: 0.5em;
+	flex: 1;
+}
+
+.divi-quote-builder-form .dqb-product-price {
+	font-weight: 600;
+	color: #3B82F6;
+	margin-top: auto;
+}
+
+.divi-quote-builder-form .dqb-no-products {
+	color: #666;
+	font-style: italic;
+	margin: 1em 0;
+}
+
+.divi-quote-builder-form .dqb-step-footer {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 1em;
+	margin-top: 1.5em;
+	padding-top: 1em;
+	border-top: 1px solid #eee;
+}
+
+.divi-quote-builder-form .dqb-total-label {
+	margin-right: 0.5em;
+}
+
+.divi-quote-builder-form .dqb-total-value {
+	font-size: 1.25em;
+	margin-right: auto;
+}
+
+.divi-quote-builder-form .dqb-btn {
+	padding: 0.5em 1.25em;
+	border-radius: 4px;
+	cursor: pointer;
+	border: 1px solid transparent;
+	transition: opacity 0.2s;
+}
+
+.divi-quote-builder-form .dqb-btn:hover {
+	opacity: 0.9;
+}
+
+.divi-quote-builder-form .dqb-btn:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+.divi-quote-builder-form .dqb-field {
+	margin-bottom: 1em;
+}
+
+.divi-quote-builder-form .dqb-field label {
+	display: block;
+	margin-bottom: 0.35em;
+}
+
+.divi-quote-builder-form .dqb-field input[type="text"],
+.divi-quote-builder-form .dqb-field input[type="email"],
+.divi-quote-builder-form .dqb-field input[type="tel"],
+.divi-quote-builder-form .dqb-field textarea {
+	width: 100%;
+	max-width: 400px;
+	padding: 0.5em 0.75em;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+}
+
+.divi-quote-builder-form .dqb-field textarea {
+	min-height: 100px;
+	resize: vertical;
+}
+
+.divi-quote-builder-form .dqb-field .required {
+	color: #b32d2e;
+}
+
+.divi-quote-builder-form .dqb-field-error {
+	display: block;
+	margin-top: 0.25em;
+	font-size: 0.875em;
+	color: #b32d2e;
+}
+
+/* Barre de progression */
+.divi-quote-builder-form .dqb-progress-wrap {
+	margin-bottom: 2em;
+}
+
+.divi-quote-builder-form .dqb-progress-steps {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 0.5em;
+}
+
+.divi-quote-builder-form .dqb-progress-step {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	flex: 1;
+	min-width: 60px;
+}
+
+.divi-quote-builder-form .dqb-progress-circle {
+	width: 2.5em;
+	height: 2.5em;
+	border-radius: 50%;
+	border: 2px solid #cbd5e1;
+	background: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-weight: 700;
+	font-size: 0.875em;
+	color: #64748b;
+	transition: border-color 0.2s, background 0.2s, color 0.2s;
+}
+
+.divi-quote-builder-form .dqb-progress-step.dqb-active .dqb-progress-circle {
+	border-color: #4f46e5;
+	background: #4f46e5;
+	color: #fff;
+}
+
+.divi-quote-builder-form .dqb-progress-step.dqb-completed .dqb-progress-circle {
+	border-color: #4f46e5;
+	background: #4f46e5;
+	color: #fff;
+}
+
+.divi-quote-builder-form .dqb-progress-label {
+	margin-top: 0.5em;
+	font-size: 0.75em;
+	font-weight: 500;
+	color: #64748b;
+}
+
+.divi-quote-builder-form .dqb-progress-step.dqb-active .dqb-progress-label,
+.divi-quote-builder-form .dqb-progress-step.dqb-completed .dqb-progress-label {
+	color: #1e293b;
+}
+
+.divi-quote-builder-form .dqb-progress-bar-bg {
+	margin-top: 1em;
+	height: 6px;
+	background: #e2e8f0;
+	border-radius: 999px;
+	overflow: hidden;
+}
+
+.divi-quote-builder-form .dqb-progress-bar-fill {
+	height: 100%;
+	background: #4f46e5;
+	border-radius: 999px;
+	transition: width 0.3s ease;
+}
+
+/* Cartes type SelectionCard */
+.divi-quote-builder-form .dqb-cards-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+	gap: 1em;
+	margin-bottom: 1.5em;
+}
+
+.divi-quote-builder-form .dqb-selection-card {
+	display: flex;
+	flex-direction: column;
+	padding: 1.25em;
+	border: 2px solid #e2e8f0;
+	border-radius: 12px;
+	cursor: pointer;
+	transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+	position: relative;
+}
+
+.divi-quote-builder-form .dqb-selection-card:hover {
+	border-color: #c7d2fe;
+	box-shadow: 0 2px 8px rgba(79, 70, 229, 0.08);
+}
+
+.divi-quote-builder-form .dqb-selection-card:has(input:checked) {
+	border-color: #4f46e5;
+	background: rgba(79, 70, 229, 0.05);
+	box-shadow: 0 0 0 1px #4f46e5;
+}
+
+.divi-quote-builder-form .dqb-selection-card input {
+	margin: 0 0 0.5em;
+}
+
+.divi-quote-builder-form .dqb-card-content {
+	flex: 1;
+}
+
+.divi-quote-builder-form .dqb-card-label {
+	font-weight: 600;
+	display: block;
+	margin-bottom: 0.25em;
+}
+
+.divi-quote-builder-form .dqb-selection-card:has(input:checked) .dqb-card-label {
+	color: #3730a3;
+}
+
+.divi-quote-builder-form .dqb-card-desc {
+	font-size: 0.875em;
+	color: #64748b;
+	display: block;
+}
+
+.divi-quote-builder-form .dqb-card-check {
+	position: absolute;
+	bottom: 1em;
+	right: 1em;
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 50%;
+	border: 2px solid #cbd5e1;
+	background: transparent;
+	transition: border-color 0.2s, background 0.2s;
+}
+
+.divi-quote-builder-form .dqb-selection-card:has(input:checked) .dqb-card-check {
+	border-color: #4f46e5;
+	background: #4f46e5;
+}
+
+.divi-quote-builder-form .dqb-selection-card:has(input:checked) .dqb-card-check::after {
+	content: "";
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -60%) rotate(45deg);
+	width: 5px;
+	height: 10px;
+	border: solid #fff;
+	border-width: 0 2px 2px 0;
+}
+
+.divi-quote-builder-form .dqb-step-desc {
+	color: #64748b;
+	margin-bottom: 1.25em;
+}
+
+.divi-quote-builder-form .dqb-subtitle {
+	font-size: 1em;
+	font-weight: 600;
+	margin: 0 0 0.75em;
+}
+
+.divi-quote-builder-form .dqb-timeline-options {
+	margin-bottom: 1.5em;
+}
+
+.divi-quote-builder-form .dqb-budget-slider-wrap {
+	margin-bottom: 1.5em;
+}
+
+.divi-quote-builder-form .dqb-budget-slider {
+	position: relative;
+	padding: 1em 0;
+}
+
+.divi-quote-builder-form .dqb-budget-range {
+	width: 100%;
+	height: 8px;
+	accent-color: #4f46e5;
+}
+
+.divi-quote-builder-form .dqb-budget-value {
+	display: block;
+	text-align: center;
+	margin-top: 0.5em;
+	font-weight: 700;
+	color: #4f46e5;
+}
+
+.divi-quote-builder-form .dqb-step-footer-only {
+	border-top: none;
+	padding-top: 0;
+}
+
+/* Bloc récapitulatif */
+.divi-quote-builder-form .dqb-summary-block {
+	margin-top: 2em;
+	padding: 1.5em;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	background: #f8fafc;
+}
+
+.divi-quote-builder-form .dqb-summary-head {
+	text-align: center;
+	margin-bottom: 1.5em;
+}
+
+.divi-quote-builder-form .dqb-summary-title {
+	font-size: 1.5em;
+	margin: 0 0 0.5em;
+}
+
+.divi-quote-builder-form .dqb-summary-intro {
+	color: #64748b;
+	margin: 0;
+}
+
+.divi-quote-builder-form .dqb-summary-body {
+	border-top: 1px solid #e2e8f0;
+	border-bottom: 1px solid #e2e8f0;
+	padding: 1em 0;
+	margin: 1em 0;
+}
+
+.divi-quote-builder-form .dqb-summary-section {
+	margin-bottom: 1.25em;
+}
+
+.divi-quote-builder-form .dqb-summary-section:last-child {
+	margin-bottom: 0;
+}
+
+.divi-quote-builder-form .dqb-summary-section h4 {
+	font-size: 0.75em;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: #64748b;
+	margin: 0 0 0.5em;
+}
+
+.divi-quote-builder-form .dqb-summary-section ul {
+	margin: 0;
+	padding-left: 1.25em;
+}
+
+.divi-quote-builder-form .dqb-summary-section p,
+.divi-quote-builder-form .dqb-summary-section li {
+	margin: 0.25em 0;
+}
+
+.divi-quote-builder-form .dqb-summary-pre {
+	white-space: pre-wrap;
+}
+
+.divi-quote-builder-form .dqb-summary-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75em;
+	justify-content: flex-end;
+	margin-top: 1em;
+}
+
+.divi-quote-builder-form .dqb-form-hidden,
+.divi-quote-builder-form .dqb-hidden {
+	display: none !important;
+}

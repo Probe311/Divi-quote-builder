@@ -1,0 +1,26 @@
+# Logs
+*.log
+logs/
+
+# Environment / secrets
+.env
+.env.*
+
+# WordPress config / uploads (if any)
+wp-config.php
+uploads/
+
+# Dependencies
+node_modules/
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

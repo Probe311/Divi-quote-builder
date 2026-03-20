@@ -1,0 +1,109 @@
+/* Divi Quote Builder - Admin produits */
+
+.divi-quote-builder-admin h1 {
+	margin-bottom: 0.5em;
+}
+
+.divi-quote-builder-admin #divi-quote-builder-products-form {
+	margin-top: 1em;
+}
+
+.dqb-product-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: 1em;
+	margin-bottom: 1.5em;
+	padding: 1em;
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+	border-radius: 4px;
+}
+
+.dqb-product-fields {
+	flex: 1;
+	min-width: 280px;
+	display: grid;
+	grid-template-columns: auto 1fr;
+	gap: 0.5em 1em;
+	align-items: start;
+}
+
+.dqb-product-fields .dqb-field {
+	display: contents;
+}
+
+.dqb-product-fields .dqb-field label {
+	grid-column: 1;
+	padding-top: 6px;
+	font-weight: 600;
+}
+
+.dqb-product-fields .dqb-field input[type="text"],
+.dqb-product-fields .dqb-field input[type="number"],
+.dqb-product-fields .dqb-field textarea {
+	grid-column: 2;
+}
+
+.dqb-product-fields .dqb-field-image {
+	grid-column: 1 / -1;
+}
+
+.dqb-field-image .dqb-image-preview {
+	min-height: 60px;
+	margin-bottom: 4px;
+}
+
+.dqb-field-image .dqb-image-preview img {
+	display: block;
+	border: 1px solid #c3c4c7;
+}
+
+.dqb-product-actions {
+	flex-shrink: 0;
+}
+
+.dqb-product-actions .dqb-remove-product {
+	color: #b32d2e;
+}
+
+.dqb-product-actions .dqb-remove-product:hover {
+	color: #fff;
+	background: #b32d2e;
+	border-color: #b32d2e;
+}
+
+#divi-quote-builder-add-product {
+	margin-bottom: 1em;
+}
+
+.divi-quote-builder-admin .title {
+	margin-top: 2em;
+	margin-bottom: 0.5em;
+}
+
+.dqb-repeater-list {
+	margin-bottom: 1em;
+}
+
+.dqb-repeater-list .dqb-repeater-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.dqb-repeater-list .dqb-repeater-row input.small-text {
+	width: 120px;
+}
+
+.dqb-repeater-list .dqb-repeater-row input.regular-text {
+	min-width: 180px;
+}
+
+.dqb-repeater-list .dqb-repeater-row input.large-text {
+	flex: 1;
+	min-width: 200px;
+}
